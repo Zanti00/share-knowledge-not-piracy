@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Share Knowledge, Not Piracy</title>
+<meta name="claude:search" content="A digital advocacy campaign mini-website about digital piracy and copyright for Filipino students. It explains what piracy is, a real NBI case, why it matters, Philippine laws, and do's and don'ts, with an animated poster, an animated scene of two students deciding whether to share a paid reviewer, a share-or-not check and a pledge. Glossy royal blue, sky blue and bright white palette with sunny amber accents.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --royal:#1D4ED8;--navy:#0F2A80;--sky:#38BDF8;--white:#F0F9FF;--amber:#FFB020;
+  --gloss:linear-gradient(180deg,rgba(255,255,255,.36),rgba(255,255,255,.1) 49%,rgba(255,255,255,0) 50%);
+  --amberg:linear-gradient(180deg,#FFD067,#FFB020 55%,#F29A06);
+  --blueg:linear-gradient(180deg,#3B6FF0,#1D4ED8 55%,#1639B0);
+  --bg:#F0F9FF;--text:#0F2A5C;--muted:#4A6490;--line:rgba(29,78,216,.2);--accent:#1D4ED8;--eyebrow:#B45F00;
+  --s1:#FFFFFF;--s2:#F0F9FF;--s3:#E3F3FD;--s4:#D3ECFB;--c1:#FFFFFF;--c2:#EAF6FE;--chk:#B45F00;--nav:rgba(255,255,255,.9);
+  --sh:0 10px 24px rgba(29,78,216,.16);--hi:rgba(255,255,255,.95);
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#071A45;--text:#EAF6FF;--muted:#B5D3F2;--line:rgba(56,189,248,.32);--accent:#7DD3FC;--eyebrow:#FFB020;--s1:#0B2362;--s2:#081C50;--s3:#0D296E;--s4:#0A2160;--c1:#14398F;--c2:#0F2F78;--chk:#FFB020;--nav:rgba(7,26,69,.92);--sh:0 10px 24px rgba(0,0,0,.35);--hi:rgba(255,255,255,.18);}}
+:root[data-theme="dark"]{--bg:#071A45;--text:#EAF6FF;--muted:#B5D3F2;--line:rgba(56,189,248,.32);--accent:#7DD3FC;--eyebrow:#FFB020;--s1:#0B2362;--s2:#081C50;--s3:#0D296E;--s4:#0A2160;--c1:#14398F;--c2:#0F2F78;--chk:#FFB020;--nav:rgba(7,26,69,.92);--sh:0 10px 24px rgba(0,0,0,.35);--hi:rgba(255,255,255,.18);}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;margin:0 0 .5em}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+nav{position:sticky;top:0;z-index:5;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 4px 16px rgba(29,78,216,.12)}
+nav .wrap{display:flex;gap:18px;align-items:center;overflow-x:auto;padding-top:12px;padding-bottom:12px;white-space:nowrap}
+nav b{font-family:'Fraunces',Georgia,serif;color:var(--accent);margin-right:auto}
+nav a{color:var(--text);text-decoration:none;font-size:.9rem;font-weight:500;padding:6px 13px;border-radius:999px;transition:background .25s,color .25s}
+nav a:hover{color:var(--accent)}
+nav a.active,nav a.active:hover{background:var(--gloss),var(--amberg);color:var(--navy);font-weight:700;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 3px 10px rgba(242,154,6,.4)}
+.hero,.cta,.band{position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(90% 70% at 12% -10%,rgba(255,255,255,.42),transparent 60%),
+  radial-gradient(70% 60% at 92% 112%,rgba(56,189,248,.7),transparent 70%),
+  linear-gradient(115deg,transparent 38%,rgba(255,255,255,.13) 48%,transparent 58%),
+  linear-gradient(160deg,#1D4ED8 0%,#2358E0 55%,#2F7BEA 100%)}
+.hero{padding:64px 0 72px;text-align:center}
+.hero h1{font-size:clamp(2.2rem,7vw,4.2rem);font-weight:800;margin:.2em 0;text-shadow:0 2px 14px rgba(7,26,90,.35)}
+.hero h1 span{color:var(--amber)}
+.hero p{font-size:1.2rem;max-width:560px;margin:0 auto 24px;color:#F0F9FF}
+.btn{display:inline-block;background:var(--gloss),var(--amberg);color:var(--navy);font:inherit;font-weight:700;padding:12px 26px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -2px 0 rgba(180,100,0,.25),0 8px 18px rgba(7,26,90,.35);transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
+section{padding:56px 0;background:linear-gradient(180deg,var(--s1),var(--s2))}
+section.alt{background:linear-gradient(180deg,var(--s3),var(--s4))}
+section.band{padding:56px 0;color:#fff}
+.eyebrow{color:var(--eyebrow);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;margin-bottom:6px}
+.band .eyebrow,.cta .eyebrow{color:var(--amber)}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);color:var(--accent)}
+.band h2{color:#fff;text-shadow:0 2px 10px rgba(7,26,90,.3)}
+.card,.chip,.case,.box.do{background:linear-gradient(180deg,var(--c1),var(--c2));border:1.5px solid var(--line);box-shadow:var(--sh),inset 0 1px 0 var(--hi),inset 0 -3px 0 rgba(56,189,248,.14);color:var(--text)}
+.def{display:grid;gap:24px;grid-template-columns:1.3fr 1fr;align-items:center}
+.def blockquote{margin:0;font-size:1.15rem;border-left:5px solid var(--amber);padding-left:18px}
+.chips{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.chip{border-radius:16px;padding:16px 18px;text-align:center;font-size:.85rem;font-weight:600;min-width:92px;border-bottom:4px solid var(--amber)}
+.chip i{display:block;font-style:normal;font-size:2rem}
+.case{border-radius:20px;padding:28px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.case .date{display:inline-block;background:var(--gloss),var(--amberg);color:var(--navy);padding:3px 12px;border-radius:999px;font-size:.8rem;font-weight:700;box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
+.case small{color:var(--muted);display:block;margin-top:10px}
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{border-radius:18px;padding:22px}
+.card h3{font-size:1.15rem;color:var(--accent);margin:.3em 0}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.law{border-top:6px solid var(--amber)}
+.law b{font-family:'Fraunces',Georgia,serif;font-size:1.5rem;color:var(--accent)}
+.cols{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.box{border-radius:20px;padding:26px}
+.do{border:3px solid var(--amber)!important}
+.dont{background:var(--gloss),var(--blueg);color:#fff;box-shadow:0 10px 24px rgba(29,78,216,.35),inset 0 1px 0 rgba(255,255,255,.45)}
+.dont h3{color:#fff}
+.box h3{font-size:1.5rem}
+.box ul{list-style:none;margin:0;padding:0}
+.box li{padding:9px 0 9px 34px;position:relative;border-bottom:1px dashed var(--line)}
+.dont li{border-color:rgba(255,255,255,.3)}
+.box li:last-child{border:0}
+.box li::before{position:absolute;left:0;font-weight:800;font-size:1.1rem;font-family:'DM Sans',sans-serif;font-variant-emoji:text}
+.do li::before{content:"\2713";color:var(--chk)}
+.dont li::before{content:"\2715";color:var(--amber)}
+.remember{background:var(--gloss),var(--amberg);color:var(--navy);border-radius:20px;padding:30px;box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 10px 24px rgba(242,154,6,.35)}
+.remember h3{color:var(--navy)}
+.cta{text-align:center;padding:72px 0}
+.cta h2{color:#fff;font-size:clamp(1.8rem,6vw,3.4rem);font-weight:800;text-transform:uppercase;text-shadow:0 2px 14px rgba(7,26,90,.35)}
+.tags{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.tags span{border:2px solid var(--amber);border-radius:999px;padding:8px 18px;font-weight:700;color:#fff;background:var(--gloss),rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+footer{padding:26px 0;text-align:center;font-size:.85rem;color:var(--muted);background:var(--bg)}
+.poster{width:100%;max-width:460px;height:auto;margin:0 auto 18px;display:block;filter:drop-shadow(0 12px 18px rgba(7,26,90,.4))}
+.fl{animation:fl 4s ease-in-out infinite}.fl2{animation-delay:-1.3s}.fl3{animation-delay:-2.6s}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.ring{transform-box:fill-box;transform-origin:center;animation:rg 3s ease-out infinite}.ring2{animation-delay:-1.5s}
+@keyframes rg{0%{transform:scale(.7);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.scan{animation:sc 2.8s linear infinite}
+@keyframes sc{0%{transform:translateY(0)}100%{transform:translateY(90px)}}
+.chip i svg,.ico svg,.pin svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.chip i svg{width:40px;height:40px;color:var(--accent)}
+.ico svg{width:34px;height:34px;color:var(--accent)}
+.pin{text-align:center}.pin svg{width:56px;height:56px;color:var(--accent)}
+.scene{width:100%;height:auto;display:block;margin-top:26px;background:linear-gradient(180deg,#FFFFFF,#EAF6FE);border:1.5px solid var(--line);border-radius:20px;box-shadow:var(--sh),inset 0 1px 0 #fff}
+.scene .t{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;fill:#0F2A80}
+.scene .ground{stroke:rgba(29,78,216,.3);stroke-width:3}
+.file{animation:fx 9s ease-in-out infinite}
+@keyframes fx{0%,8%{transform:translate(0,0)}22%{transform:translate(0,-62px)}52%{transform:translate(122px,-62px)}60%{transform:translate(108px,-62px)}86%{transform:translate(0,-62px)}100%{transform:translate(0,0)}}
+.stop{transform-box:fill-box;transform-origin:center;animation:st 9s ease-in-out infinite}
+@keyframes st{0%,40%{transform:scale(.88);opacity:.6}52%,70%{transform:scale(1.12);opacity:1}100%{transform:scale(.88);opacity:.6}}
+.say{animation:sy 9s ease-in-out infinite}
+@keyframes sy{0%,50%{opacity:0}58%,84%{opacity:1}94%,100%{opacity:0}}
+.wave{transform-box:fill-box;transform-origin:50% 100%;animation:wv 1.4s ease-in-out infinite}
+@keyframes wv{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.blink{transform-box:fill-box;transform-origin:center;animation:bl 4s infinite}
+@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.bob{animation:bb 3s ease-in-out infinite}
+@keyframes bb{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.ph{transform-box:fill-box;transform-origin:center;animation:ph 2s ease-in-out infinite}.ph:nth-of-type(2n){animation-delay:-.7s}
+@keyframes ph{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+.caps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:14px;color:var(--muted);font-size:.95rem}
+.caps b{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.fl,.ring,.scan,.file,.stop,.wave,.blink,.bob,.ph,.say{animation:none}}
+@media(max-width:700px){.def,.case{grid-template-columns:1fr}.case .pin{text-align:left}}
+
+/* Color updates */
+nav{background:#071A45;border-bottom-color:rgba(56,189,248,.32)}
+nav b{color:#FFFFFF}
+.star{width:18px;height:18px;fill:currentColor;vertical-align:-2px}
+nav a,nav a:hover{color:#EAF6FF}
+nav a:hover{background:rgba(255,255,255,.12)}
+nav a.active,nav a.active:hover{color:#0F2A80}
+
+#audience{--accent:#7DD3FC;--eyebrow:#FFB020;--muted:#B5D3F2;color:#EAF6FF;background:linear-gradient(180deg,#0D296E,#0A2160)}
+#audience .scene{background:linear-gradient(180deg,#FFF7B8,#FFE45C);border-color:#E6C200}
+#audience .say rect,#audience .say path{fill:#FFFFFF}
+
+#why .card:nth-child(odd){background:linear-gradient(180deg,#FFEF8A,#FFDD33);border-color:#E6C200}
+#why .card:nth-child(odd) :is(h3,.ico svg){color:#0F2A80}
+#why .card:nth-child(odd) p{color:#0F2A5C}
+#why .card:nth-child(even){background:var(--gloss),var(--blueg);border-color:#1639B0}
+#why .card:nth-child(even) :is(h3,p,.ico svg){color:#fff}
+
+#pledge,#law,#learn{--accent:#1D4ED8;--eyebrow:#A55600;color:#0F2A5C;background:linear-gradient(180deg,#F0F9FF,#DCEFFD);color-scheme:light}
+#law .card{background:linear-gradient(180deg,#FFFFFF,#F4FAFF);border-color:rgba(29,78,216,.22);border-top:6px solid #FFB020;color:#0F2A5C;box-shadow:0 10px 24px rgba(29,78,216,.14)}
+
+/* Pledge */
+.lead{margin:0 0 22px;max-width:560px}
+.meter{display:flex;align-items:center;gap:14px;margin-bottom:22px;font-weight:700;color:#0F2A80}
+.meter .track{flex:1;height:14px;border-radius:99px;background:#fff;border:1.5px solid rgba(29,78,216,.22);overflow:hidden}
+.meter .fill{display:block;height:100%;width:0;background:linear-gradient(90deg,#FFE033,#FFB020);transition:width .4s}
+.promises{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.promise{position:relative;display:block;cursor:pointer}
+.promise input{position:absolute;opacity:0;width:1px;height:1px}
+.tile{height:100%;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:26px 20px 20px;border-radius:24px;background:#fff;border:2px solid rgba(29,78,216,.18);box-shadow:0 10px 24px rgba(29,78,216,.14);transition:transform .2s}
+.promise:hover .tile{transform:translateY(-5px)}
+.promise input:focus-visible+.tile{outline:3px solid #1D4ED8;outline-offset:3px}
+.medal{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:linear-gradient(180deg,#FFF3A0,#FFE033);color:#0F2A80}
+.medal svg{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile strong{font-family:'Fraunces',Georgia,serif;font-size:1.3rem;line-height:1.2}
+.tile .words{font-size:.95rem}
+.tap{margin-top:auto;padding:8px 20px;border-radius:99px;background:#FFE033;color:#0F2A80;font-weight:700;font-size:.9rem}
+.tap::after{content:"I promise"}
+.promise input:checked+.tile{background:linear-gradient(160deg,#1D4ED8,#2F7BEA);border-color:#1D4ED8;color:#fff}
+.promise input:checked+.tile .tap::after{content:"\2713  Promised"}
+.badge{margin-top:24px;padding:28px 20px;text-align:center;border-radius:24px;background:linear-gradient(180deg,#FFF7B8,#FFE45C);border:3px dashed #0F2A80;color:#0F2A80;animation:pop .5s ease-out}
+.badge[hidden]{display:none}
+.badge h3{font-size:1.7rem;margin:0 0 6px}
+.badge input{font:inherit;text-align:center;width:min(320px,100%);margin-top:12px;padding:10px 16px;border-radius:99px;border:2px solid #0F2A80;background:#fff;color:#0F2A80}
+.badge .cbtn{margin-top:14px;background:linear-gradient(180deg,#3B6FF0,#1D4ED8);color:#fff;box-shadow:0 5px 0 #0F2A80}
+#err{margin:8px 0 0;font-weight:700;min-height:1.6em}
+#cert{margin-top:24px;text-align:center;animation:pop .5s ease-out}
+#cert[hidden]{display:none}
+#cv{display:block;width:100%;max-width:760px;height:auto;margin:0 auto 20px;border-radius:12px;box-shadow:0 18px 40px rgba(7,26,90,.3)}
+
+/* Quiz */
+.quiz{max-width:680px;margin:0 auto;padding:30px 24px;border-radius:28px;background:linear-gradient(180deg,#FFFFFF,#E3F3FD);border:2px solid #BFE3FB;box-shadow:0 18px 40px rgba(7,26,90,.3);color:#0F2A5C;text-align:center}
+.quiz [hidden]{display:none}
+.quiz h3{font-size:1.5rem;color:#0F2A80}
+.dots{display:flex;gap:8px;margin-bottom:8px}
+.dots i{flex:1;height:8px;border-radius:99px;background:#CFE6F8}
+.dots i.now{background:#1D4ED8}.dots i.ok{background:#16A34A}.dots i.no{background:#E0524D}
+.count{margin:0 0 18px;font-size:.85rem;font-weight:700;color:#4A6490;text-align:left}
+.msg{display:flex;gap:12px;align-items:flex-end;text-align:left;margin-bottom:22px}
+.ava{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#1D4ED8;color:#fff;font-weight:700}
+.bubble{margin:0;padding:16px 18px;border-radius:20px 20px 20px 4px;background:#fff;border:1.5px solid #BFE3FB;font-size:1.1rem;font-weight:500}
+.choices{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.yb{font:inherit;font-weight:700;padding:14px 22px;border-radius:99px;border:0;cursor:pointer;background:linear-gradient(180deg,#FFEA5C,#FFD60A);color:#0F2A80;box-shadow:0 5px 0 #D9A900;transition:transform .1s,box-shadow .1s,opacity .2s}
+.yb:hover:enabled{filter:brightness(1.06)}
+.yb:active:enabled{transform:translateY(4px);box-shadow:0 1px 0 #D9A900}
+.yb:disabled{cursor:default;opacity:.45}
+.yb.picked:disabled{opacity:1;outline:3px solid #0F2A80;outline-offset:2px}
+.verdict{margin:22px 0 16px;padding:16px;border-radius:16px;text-align:left;border-left:6px solid #16A34A;background:#E8F8EE;animation:pop .35s ease-out}
+.verdict.no{border-color:#E0524D;background:#FDECEB}
+.verdict b{display:block;font-size:1.1rem}
+.big{font-family:'Fraunces',Georgia,serif;font-size:4rem;line-height:1;margin:6px 0 12px;color:#1D4ED8}
+.recap{list-style:none;padding:0;margin:18px 0 22px;text-align:left}
+.recap li{padding:10px 14px;margin-bottom:8px;border-radius:12px;background:#fff;border:1.5px solid #BFE3FB;font-size:.92rem}
+.chips .chip{background:linear-gradient(180deg,#FFFFFF,#E3F3FD);color:#0F2A5C;border:1.5px solid #BFE3FB;border-bottom:4px solid #FFB020}
+.chips .chip i svg{color:#1D4ED8}
+.choices .yb{display:flex;align-items:center;justify-content:center;gap:10px;background:#FFFFFF;border:2px solid #BFE3FB;box-shadow:0 5px 0 #BFE3FB}
+.choices .yb:active:enabled{box-shadow:0 1px 0 #BFE3FB}
+.choices .yb.picked:disabled{border-color:#0F2A80}
+.ic{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.badge h3 .ic{width:30px;height:30px;vertical-align:-4px}
+.recap .ic{width:16px;height:16px;vertical-align:-3px;margin-right:6px;color:#16A34A}
+.recap .no .ic{color:#E0524D}
+.again{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.again .alt2{background:#fff;border:2px solid #BFE3FB;box-shadow:0 5px 0 #BFE3FB}
+.note{font-size:.85rem;color:#4A6490}
+.back{font:inherit;font-weight:700;background:none;border:0;color:#1D4ED8;text-decoration:underline;cursor:pointer;padding:8px 14px}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.badge,.verdict,#cert{animation:none}.meter .fill,.tile{transition:none}}
+@media(max-width:480px){.choices{grid-template-columns:1fr}}
+
+.tags span{background:var(--gloss),#FFE033;border-color:#FFE033;color:#0F2A80}
+/* Flip cards */
+.flip{perspective:1000px;cursor:pointer;border-radius:18px}
+.turn{display:grid;height:100%;transform-style:preserve-3d;transition:transform .6s}
+.turn>*{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.back-face{transform:rotateY(180deg);border-radius:18px;padding:22px;background:linear-gradient(160deg,#1D4ED8,#2F7BEA);color:#fff;box-shadow:0 10px 24px rgba(29,78,216,.3);border-top:6px solid #FFB020}
+.back-face b{font-family:'Fraunces',Georgia,serif;font-size:1.3rem}
+.back-face p{margin:10px 0 0;font-size:.95rem}
+.back-face .pen{padding-top:10px;border-top:1px dashed rgba(255,255,255,.5)}
+.hint{display:block;margin-top:12px;font-size:.8rem;font-weight:700;color:#4A6490}
+.flip:focus .turn{transform:rotateY(180deg)}
+.flip:focus-visible{outline:3px solid #1D4ED8;outline-offset:4px}
+@media(hover:hover){.flip:focus:not(:focus-visible):not(:hover) .turn{transform:none}.flip:hover .turn{transform:rotateY(180deg)}}
+@media(prefers-reduced-motion:reduce){.turn{transition:none}}
+/* Case link and learn more */
+a.case{text-decoration:none;transition:transform .2s}
+a.case:hover{transform:translateY(-4px)}
+a.case:focus-visible{outline:3px solid #FFB020;outline-offset:4px}
+.read{display:inline-block;margin-top:12px;font-weight:700;color:var(--accent);text-decoration:underline}
+.also{margin:14px 0 0;font-size:.9rem}
+.also a{color:#fff;font-weight:700}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{font:inherit;font-weight:700;cursor:pointer;padding:10px 20px;border-radius:99px;border:2px solid #BFE3FB;background:#fff;color:#0F2A80}
+.tabs button[aria-pressed="true"]{background:#1D4ED8;border-color:#1D4ED8;color:#fff}
+.panel{background:#fff;border:1.5px solid #BFE3FB;border-radius:20px;padding:22px 26px;box-shadow:0 10px 24px rgba(29,78,216,.14)}
+.panel[hidden]{display:none}
+.panel p{margin:0 0 10px}.panel ul,.panel ol{margin:0;padding-left:22px}.panel li{margin:6px 0}
+.panel a{color:#1D4ED8;font-weight:700}
+.panel details{padding:10px 0;border-bottom:1px dashed #BFE3FB}
+.panel details:last-child{border:0}
+.panel summary{cursor:pointer;font-weight:700}
+.panel details p{margin:8px 0 0}
+/* Perfect score */
+.cap{display:block;width:130px;height:auto;margin:0 auto 10px;animation:drop .9s cubic-bezier(.3,1.5,.5,1) both}
+.cap[hidden]{display:none}
+@keyframes drop{from{opacity:0;transform:translateY(-90px) rotate(-25deg)}to{opacity:1;transform:none}}
+#confetti{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:20}
+#confetti i{position:absolute;top:-20px;width:10px;height:16px;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--x),110vh) rotate(var(--r))}}
+@media(prefers-reduced-motion:reduce){.cap{animation:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 7.1L12 17.7l-6.2 3.6 1.4-7.1L2 9.4l7-.8z"/></svg> ShareKnowledge</b><a href="#what">What</a><a href="#case">Case</a><a href="#learn">Learn</a><a href="#why">Why</a><a href="#law">Law</a><a href="#act">Act</a><a href="#check">Check</a><a href="#pledge">Pledge</a></div></nav>
+
+<header class="hero"><div class="wrap">
+  <svg class="poster" viewBox="0 0 400 270" role="img" aria-label="Animated poster: a laptop showing a copyright shield while a PDF, an e-book and a video file float around it and a padlock keeps them safe">
+    <defs><linearGradient id="amb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD268"/><stop offset=".55" stop-color="#FFB020"/><stop offset="1" stop-color="#F29A06"/></linearGradient><clipPath id="scr"><rect x="124" y="64" width="152" height="92" rx="5"/></clipPath></defs>
+    <circle class="ring" cx="200" cy="112" r="70" fill="none" stroke="#FFB020" stroke-width="2"/>
+    <circle class="ring ring2" cx="200" cy="112" r="70" fill="none" stroke="#FFB020" stroke-width="2"/>
+    <rect x="120" y="60" width="160" height="100" rx="8" fill="#0F2A80" stroke="#F0F9FF" stroke-width="3"/>
+    <path d="M98 168h204l-14 16H112z" fill="#F0F9FF"/>
+    <g clip-path="url(#scr)"><rect class="scan" x="124" y="60" width="152" height="6" fill="#38BDF8" opacity=".6"/></g>
+    <path d="M200 74l32 11v24c0 19-13 32-32 39-19-7-32-20-32-39V85z" fill="url(#amb)" stroke="#F0F9FF" stroke-width="3"/>
+    <text x="200" y="124" text-anchor="middle" font-size="34" fill="#0F2A80" font-family="Fraunces,Georgia,serif" font-weight="800">©</text>
+    <g transform="translate(36,36)"><g class="fl"><rect width="38" height="48" rx="4" fill="#F0F9FF"/><rect x="7" y="9" width="24" height="3" fill="#38BDF8"/><rect x="7" y="16" width="24" height="3" fill="#38BDF8"/><rect x="7" y="23" width="16" height="3" fill="#38BDF8"/><text x="19" y="42" text-anchor="middle" font-size="10" font-weight="700" fill="#1D4ED8" font-family="DM Sans,sans-serif">PDF</text></g></g>
+    <g transform="translate(318,34)"><g class="fl fl2"><rect width="42" height="50" rx="3" fill="#38BDF8"/><rect width="6" height="50" fill="#0F2A80"/><rect x="14" y="10" width="21" height="3" fill="#F0F9FF"/><rect x="14" y="17" width="15" height="3" fill="#F0F9FF"/></g></g>
+    <g transform="translate(318,172)"><g class="fl fl3"><rect width="58" height="40" rx="5" fill="url(#amb)"/><path d="M24 11l17 9-17 9z" fill="#0F2A80"/></g></g>
+    <g transform="translate(38,172)"><g class="fl fl2"><path d="M6 16v-6a9 9 0 0 1 18 0v6" fill="none" stroke="#FFB020" stroke-width="4"/><rect y="16" width="30" height="24" rx="4" fill="url(#amb)"/><circle cx="15" cy="26" r="3" fill="#0F2A80"/><rect x="13.5" y="27" width="3" height="7" fill="#0F2A80"/></g></g>
+    <text x="200" y="216" text-anchor="middle" font-size="15" letter-spacing="3" font-weight="700" fill="#F0F9FF" font-family="DM Sans,sans-serif">PROTECT WHAT CREATORS MAKE</text>
+  </svg>
+  <h1>Share Knowledge,<br><span>Not Piracy!</span></h1>
+  <p>Learn responsibly. Share legally. Respect creators.</p>
+  <a class="btn" href="#what">Start learning ↓</a>
+</div></header>
+
+<section id="audience"><div class="wrap">
+  <div class="eyebrow">Who this is for</div>
+  <h2>Made for students like you</h2>
+  <p style="font-size:1.1rem;max-width:680px;margin:0">Students who use and share reviewers, e-books, and video lectures online, especially in group chats and Facebook groups. One careless upload can hurt the people who made the material.</p>
+  <svg class="scene" viewBox="0 0 640 300" role="img" aria-label="Animated scene: a student tries to post a paid reviewer in a big group chat, and a friend holds up a stop sign and says to ask permission first">
+    <line class="ground" x1="20" y1="268" x2="620" y2="268"/>
+    <rect x="100" y="232" width="104" height="6" rx="3" fill="#38BDF8"/><rect x="106" y="238" width="5" height="30" fill="#38BDF8"/><rect x="192" y="238" width="5" height="30" fill="#38BDF8"/>
+    <rect x="132" y="198" width="52" height="34" rx="3" fill="#0F2A80"/><rect x="128" y="230" width="60" height="3" fill="#1D4ED8"/>
+    <rect x="62" y="178" width="56" height="90" rx="18" fill="#1D4ED8"/>
+    <path d="M108 204L138 224" stroke="#D9A066" stroke-width="9" stroke-linecap="round"/>
+    <g class="bob"><circle cx="90" cy="152" r="22" fill="#D9A066"/><path d="M68 150c0-20 14-28 24-28s22 8 22 26c-8-10-30-12-46 2z" fill="#2b1a0e"/><g class="blink"><circle cx="82" cy="155" r="2.4" fill="#2b1a0e"/><circle cx="98" cy="155" r="2.4" fill="#2b1a0e"/></g><path d="M84 166q6 4 12 0" stroke="#2b1a0e" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+    <g transform="translate(198,178)"><g class="file"><rect width="30" height="38" rx="3" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/><rect x="6" y="8" width="18" height="3" fill="#38BDF8"/><rect x="6" y="15" width="18" height="3" fill="#38BDF8"/><text x="15" y="31" text-anchor="middle" font-size="8" font-weight="700" fill="#1D4ED8" font-family="DM Sans,sans-serif">PDF</text></g></g>
+    <rect x="324" y="216" width="56" height="52" rx="16" fill="url(#amb)"/>
+    <g class="wave"><path d="M376 230L388 204" stroke="#C98B58" stroke-width="9" stroke-linecap="round"/></g>
+    <line x1="388" y1="134" x2="388" y2="204" stroke="#0F2A80" stroke-width="4"/>
+    <g class="bob"><circle cx="352" cy="192" r="22" fill="#C98B58"/><path d="M330 190c0-18 12-26 22-26s22 8 22 24c-6-8-28-10-44 2z" fill="#3b2314"/><circle cx="331" cy="176" r="8" fill="#3b2314"/><g class="blink"><circle cx="344" cy="195" r="2.4" fill="#2b1a0e"/><circle cx="360" cy="195" r="2.4" fill="#2b1a0e"/></g><path d="M346 204q6-4 12 0" stroke="#2b1a0e" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+    <g class="stop"><circle cx="388" cy="104" r="30" fill="#FFFFFF" stroke="#FFB020" stroke-width="8"/><text x="388" y="114" text-anchor="middle" font-size="28" fill="#0F2A80" font-family="Fraunces,Georgia,serif" font-weight="800">©</text><path d="M367 125L409 83" stroke="#FFB020" stroke-width="8" stroke-linecap="round"/></g>
+    <g class="say"><rect x="208" y="228" width="104" height="36" rx="10" fill="#FFF1CC" stroke="#FFB020" stroke-width="2"/><path d="M311 238l14 8-14 8z" fill="#FFF1CC"/><text class="t" x="260" y="243" text-anchor="middle">Ask permission</text><text class="t" x="260" y="257" text-anchor="middle">first!</text></g>
+    <rect x="440" y="46" width="176" height="104" rx="16" fill="#38BDF8"/><path d="M472 150l8 20 14-20z" fill="#38BDF8"/>
+    <text class="t" x="528" y="70" text-anchor="middle">Big group chat</text>
+    <circle class="ph" cx="478" cy="98" r="11" fill="#FFFFFF"/><circle class="ph" cx="512" cy="98" r="11" fill="#D9A066"/><circle class="ph" cx="546" cy="98" r="11" fill="#1D4ED8"/><circle class="ph" cx="580" cy="98" r="11" fill="#0F2A80"/>
+    <circle class="ph" cx="478" cy="128" r="11" fill="#0F2A80"/><circle class="ph" cx="512" cy="128" r="11" fill="#FFFFFF"/><circle class="ph" cx="546" cy="128" r="11" fill="#D9A066"/><circle class="ph" cx="580" cy="128" r="11" fill="#1D4ED8"/>
+  </svg>
+  <div class="caps">
+    <div><b>1. Tempted.</b> A student is about to post a paid reviewer in a big group.</div>
+    <div><b>2. Stopped.</b> A friend reminds them that buying access is not permission to redistribute.</div>
+    <div><b>3. Better.</b> Ask the creator first, or share the official link.</div>
+  </div>
+</div></section>
+
+<section id="what"><div class="wrap">
+  <div class="eyebrow">The basics</div>
+  <h2>What is digital piracy?</h2>
+  <div class="def">
+    <blockquote>The unauthorized copying, sharing, or selling of copyrighted digital materials, such as e-books, video lectures, and educational reviewers.</blockquote>
+    <div class="chips">
+      <div class="chip"><i><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg></i>E-books</div>
+      <div class="chip"><i><svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/></svg></i>PDFs</div>
+      <div class="chip"><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></i>Video lectures</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="case" class="band"><div class="wrap">
+  <div class="eyebrow">Real-life case</div>
+  <h2>Did you know?</h2>
+  <a class="case" href="https://nbi.gov.ph/press_releases/2025/08042025/8300/" target="_blank" rel="noopener noreferrer">
+    <div class="pin"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+    <div>
+      <span class="date">July 31, 2025</span>
+      <p style="font-size:1.1rem;margin:.6em 0 0">The NBI arrested an individual in Tacloban City for allegedly distributing copyrighted law review materials through Facebook without authorization.</p>
+      <small>Source: NBI, 2025. The arrest does not establish a final conviction.</small>
+      <span class="read">Read the NBI press release ↗</span>
+    </div>
+  </a>
+  <p class="also">Also reported by <a href="https://tribune.net.ph/2025/08/01/pirated-bar-review-seller-caught-in-tacloban" target="_blank" rel="noopener noreferrer">Daily Tribune ↗</a></p>
+</div></section>
+
+<section id="learn"><div class="wrap">
+  <div class="eyebrow">Go deeper</div>
+  <h2>More about piracy</h2>
+  <div class="tabs"><button type="button" aria-pressed="true" aria-controls="p0">Warning signs</button><button type="button" aria-pressed="false" aria-controls="p1">Myth or fact</button><button type="button" aria-pressed="false" aria-controls="p2">Free and legal</button><button type="button" aria-pressed="false" aria-controls="p3">Report it</button></div>
+    <div class="panel" id="p0"><p>Think twice if you see any of these:</p><ul><li>A “complete review package” sold far below the official price.</li><li>A shared Google Drive or Telegram link full of paid books or lectures.</li><li>A removed, cropped or covered watermark.</li><li>A seller using a personal account instead of the publisher or review center.</li><li>A screen recording of a paid class.</li></ul></div>
+    <div class="panel" id="p1" hidden><details><summary>“It is okay if I give credit.”</summary><p><b>Myth.</b> Credit does not replace permission.</p></details><details><summary>“I paid for it, so I can share it.”</summary><p><b>Myth.</b> Buying access does not give you the right to redistribute.</p></details><details><summary>“No © symbol means it is free.”</summary><p><b>Myth.</b> Works are protected from the moment they are created.</p></details><details><summary>“Copyright protects ideas.”</summary><p><b>Myth.</b> It protects how an idea is expressed, not the idea itself.</p></details></div>
+    <div class="panel" id="p2" hidden><p>Good places to get materials. Check each item’s license before sharing it.</p><ul><li><a href="https://openstax.org" target="_blank" rel="noopener noreferrer">OpenStax</a>: free textbooks.</li><li><a href="https://doaj.org" target="_blank" rel="noopener noreferrer">Directory of Open Access Journals</a>: free research articles.</li><li><a href="https://www.gutenberg.org" target="_blank" rel="noopener noreferrer">Project Gutenberg</a>: older books that are public domain in the US.</li><li><a href="https://www.lawphil.net" target="_blank" rel="noopener noreferrer">Lawphil</a>: Philippine laws.</li></ul></div>
+    <div class="panel" id="p3" hidden><ol><li>Do not buy, download or forward the file.</li><li>Take screenshots of the post, the seller’s page and the date.</li><li>Tell the author, publisher or review center.</li><li>Report it to the <a href="https://www.ipophil.gov.ph/intellectual-property-rights-enforcement-office-ieo/" target="_blank" rel="noopener noreferrer">IPOPHL enforcement office</a> or the NBI Cybercrime Division.</li></ol></div>
+</div></section>
+
+<section id="why"><div class="wrap">
+  <div class="eyebrow">Consequences</div>
+  <h2>Why should you care?</h2>
+  <div class="grid g4">
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4 2 4 5"/></svg></div><h3>Social</h3><p>Weakens trust between students, educators, and creators.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.5v11M9.5 9.5c0-1 1-1.7 2.5-1.7s2.5.7 2.5 1.7-1 1.5-2.5 1.8-2.5.8-2.5 1.8 1 1.7 2.5 1.7 2.5-.7 2.5-1.7"/></svg></div><h3>Economic</h3><p>May cause financial losses to content creators.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Technological</h3><p>Makes unauthorized distribution difficult to control.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M5 7h14"/><path d="M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg></div><h3>Legal</h3><p>Copyright infringement may result in legal penalties.</p></div>
+  </div>
+</div></section>
+
+<section id="law" class="alt"><div class="wrap">
+  <div class="eyebrow">Philippine laws</div>
+  <h2>Know the law</h2>
+  <div class="grid g3">
+    <div class="flip" tabindex="0"><div class="turn">
+      <div class="card law front"><b>RA 8293</b><h3>Intellectual Property Code of the Philippines</h3><span class="hint">Point or tap to flip ↻</span></div>
+      <div class="back-face"><b>RA 8293</b><p>Protects creative works from the moment they are made. The owner controls copying and sharing.</p><p class="pen"><strong>First offense:</strong> 1 to 3 years in prison and a ₱50,000 to ₱150,000 fine.</p></div>
+    </div></div>
+    <div class="flip" tabindex="0"><div class="turn">
+      <div class="card law front"><b>RA 8792</b><h3>Electronic Commerce Act of 2000</h3><span class="hint">Point or tap to flip ↻</span></div>
+      <div class="back-face"><b>RA 8792</b><p>Section 33(b) covers online piracy, such as unauthorized copying, uploading, or sharing of copyrighted works over the internet.</p><p class="pen"><strong>Penalty:</strong> at least ₱100,000 fine and 6 months to 3 years in prison.</p></div>
+    </div></div>
+    <div class="flip" tabindex="0"><div class="turn">
+      <div class="card law front"><b>RA 10175</b><h3>Cybercrime Prevention Act of 2012</h3><span class="hint">Point or tap to flip ↻</span></div>
+      <div class="back-face"><b>RA 10175</b><p>Section 6 covers crimes under other laws when they are committed using information and communications technology.</p><p class="pen"><strong>Penalty:</strong> one degree higher than the penalty in the original law.</p></div>
+    </div></div>
+  </div>
+</div></section>
+
+<section id="act"><div class="wrap">
+  <div class="eyebrow">Take action</div>
+  <h2>Be part of the solution</h2>
+  <div class="cols">
+    <div class="box do"><h3>DO</h3><ul>
+      <li>Access materials from legitimate sources.</li>
+      <li>Ask permission before sharing copyrighted content.</li>
+      <li>Respect and acknowledge original creators.</li>
+      <li>Report suspected digital piracy.</li></ul></div>
+    <div class="box dont"><h3>DON’T</h3><ul>
+      <li>Sell unauthorized copies of reviewers.</li>
+      <li>Upload paid lectures to unauthorized groups.</li>
+      <li>Share restricted accounts or materials.</li>
+      <li>Support unauthorized sellers.</li></ul></div>
+  </div>
+  <div class="remember" style="margin-top:22px">
+    <h3>Remember!</h3>
+    <p style="margin:0">Purchasing access does not grant redistribution rights. Giving credit does not replace permission, and educational use is not automatically fair use.</p>
+  </div>
+</div></section>
+
+<section id="check" class="band"><div class="wrap">
+  <div class="eyebrow">Try it</div>
+  <h2>Think before you click</h2>
+  <div class="quiz">
+    <div id="start">
+      <h3>Can you spot the safe share?</h3>
+      <p>4 tricky situations per round. For each one, choose OK to share or Don’t share.</p>
+      <button type="button" class="yb" id="go">Start the quiz</button>
+    </div>
+    <div id="play" hidden>
+      <div class="dots" id="dots"><i></i><i></i><i></i><i></i></div>
+      <p class="count" id="count"></p>
+      <div class="msg"><span class="ava" aria-hidden="true">?</span><p class="bubble" id="q"></p></div>
+      <div class="choices"><button type="button" class="yb" id="yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>OK to share</button><button type="button" class="yb" id="no"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Don’t share</button></div>
+      <div aria-live="polite"><div id="fb" hidden></div></div>
+      <button type="button" class="yb" id="next" hidden></button>
+    </div>
+    <div id="end" hidden>
+      <svg id="cap" class="cap" viewBox="0 0 120 90" role="img" aria-label="Graduation cap for a perfect score" hidden>
+        <path d="M28 42v24c8 10 20 14 32 14s24-4 32-14V42L60 56z" fill="#1D4ED8"/>
+        <path d="M60 8L4 32l56 24 56-24z" fill="#0F2A80"/>
+        <path d="M60 32l42 8v26" fill="none" stroke="#FFB020" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="60" cy="32" r="5" fill="#FFD60A"/><path d="M96 64h12l3 18H93z" fill="#FFD60A"/>
+      </svg>
+      <h3 id="rank"></h3>
+      <div class="big" id="final"></div>
+      <p id="advice"></p>
+      <ul class="recap" id="recap"></ul>
+      <p><b>Do you want to take it again, or take more?</b></p>
+      <div class="again"><button type="button" class="yb alt2" id="again">Take again</button><button type="button" class="yb" id="more">Take more</button></div>
+      <p class="note" id="left"></p>
+      <button type="button" class="back" id="home">← Back to start</button>
+    </div>
+  </div>
+</div></section>
+
+<section id="pledge"><div class="wrap">
+  <div class="eyebrow">Your call to action</div>
+  <h2>Take the pledge this week</h2>
+  <p class="lead">Make all three promises to unlock your Knowledge Sharer badge.</p>
+  <div class="meter"><span class="track"><span class="fill" id="fill"></span></span><span id="pm" aria-live="polite"></span></div>
+  <div class="promises">
+    <label class="promise"><input type="checkbox"><span class="tile"><span class="medal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M9 10l2 2 4-4"/></svg></span><strong>Get it legally</strong><span class="words">I will get my reviewers, e-books, and lectures only from legitimate sources.</span><span class="tap"></span></span></label>
+    <label class="promise"><input type="checkbox"><span class="tile"><span class="medal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M10 9a2 2 0 1 1 2 2v1M12 14h.01"/></svg></span><strong>Ask first</strong><span class="words">I will ask permission before sharing any copyrighted file.</span><span class="tap"></span></span></label>
+    <label class="promise"><input type="checkbox"><span class="tile"><span class="medal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h13l-3 4 3 4H5"/></svg></span><strong>Speak up</strong><span class="words">I will report suspected piracy instead of buying or sharing it.</span><span class="tap"></span></span></label>
+  </div>
+  <div class="badge" id="badge" hidden>
+    <h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg> Certified Knowledge Sharer</h3>
+    <p style="margin:0">Pledge complete. Type your name to get your certificate.</p>
+    <form id="cform" novalidate>
+    <input id="nm" type="text" maxlength="40" placeholder="Type your name" aria-label="Your name">
+    <div><button type="submit" class="yb cbtn">Get my certificate</button></div>
+    <p id="err" role="alert"></p>
+    </form>
+  </div>
+  <div id="cert" hidden>
+    <canvas id="cv" width="1600" height="1130" role="img"></canvas>
+    <button type="button" class="yb" id="dl">Download certificate</button>
+    <p>Now send this page to one classmate today.</p>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <h2>Think before you click.<br>Verify before you share.</h2>
+  <div class="tags"><span>#ShareKnowledgeNotPiracy</span><span>#RespectIntellectualProperty</span></div>
+</div></section>
+
+<footer><div class="wrap">Social and Professional Issues in Computing · Digital Advocacy Campaign</div></footer>
+
+<script>
+(function(){
+  var bank=[
+    {t:"A free e-book on the author’s website says “for personal use only.” You re-upload the PDF to your class drive.",a:false,e:"Free to download is not free to redistribute. Share the official link instead."},
+    {t:"A tutorial is licensed CC BY-NC. You post it for free in your class group and credit the author.",a:true,e:"This license allows non-commercial sharing as long as you give credit."},
+    {t:"A tutorial is licensed CC BY-NC. You compile it into a printed reviewer and sell it at printing cost plus ₱50.",a:false,e:"NC means non-commercial. Selling it with a markup goes beyond the license."},
+    {t:"An infographic is licensed CC BY-ND. You translate it into Filipino and post your translated version.",a:false,e:"ND means no derivatives. You may not share a changed or translated version."},
+    {t:"A library on GitHub uses the MIT License. You share a copy with your capstone team and keep the license notice.",a:true,e:"The MIT License allows copying and sharing if the notice stays with it."},
+    {t:"A public GitHub repository has no license at all. You re-upload its code as a free starter kit.",a:false,e:"Public does not mean free to reuse. With no license, the author keeps the rights."},
+    {t:"A photo has no © symbol or watermark. You post it on your organization’s page without asking.",a:false,e:"Copyright exists from the moment of creation. No symbol is needed."},
+    {t:"You learn a sorting algorithm from a paid course, then share a program you wrote yourself from scratch that uses it.",a:true,e:"Copyright does not cover ideas or methods, only how they are expressed. Your own code is yours."},
+    {t:"You quote two sentences from a textbook in your report, name the source, and submit it to your class.",a:true,e:"A short, properly credited quotation that fits fair use is allowed."},
+    {t:"You copy three full chapters of a textbook for your section, “for educational purposes only.”",a:false,e:"An educational label does not make copying large portions fair use."},
+    {t:"You share the full text of RA 8293, taken from a government website, with your groupmates for free.",a:true,e:"There is no copyright in Philippine government works such as laws."},
+    {t:"You share the original text of a novel whose author died more than 70 years ago.",a:true,e:"Protection generally lasts for the author’s life plus 50 years, so it is now public domain."},
+    {t:"You bought a reviewer. You send one friend a PDF copy and tell them to delete it after the exam.",a:false,e:"It is still a new copy made and given without permission, even if temporary."},
+    {t:"A paid lecture is uploaded by a stranger on a video site. You only share the link, not the file.",a:false,e:"Linking to an obviously unauthorized upload helps spread pirated material."},
+    {t:"A lecturer posts a free video on their own official channel. You send the link to your group chat.",a:true,e:"Sharing an official link sends viewers to the creator and copies nothing."},
+    {t:"An author emails you written permission to share their module with your section, and you share it only there.",a:true,e:"You have permission and you stayed within its limits."}
+  ];
+  var SIZE=4,KEY='sk-quiz2',items=[],ids=[],pool=[],round=0,i=0,answers=[];
+  try{var saved=JSON.parse(localStorage.getItem(KEY));if(saved){pool=saved.pool;ids=saved.ids;}}catch(e){}
+  function shuffle(a){for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1)),t=a[k];a[k]=a[j];a[j]=t;}return a;}
+  function draw(){
+    if(pool.length<SIZE)pool=shuffle(bank.map(function(_,n){return n}).filter(function(n){return ids.indexOf(n)<0}));
+    ids=pool.splice(0,SIZE);
+    try{localStorage.setItem(KEY,JSON.stringify({pool:pool,ids:ids}))}catch(e){}
+  }
+  var CHECK='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>',CROSS='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  function $(id){return document.getElementById(id)}
+  var yes=$('yes'),no=$('no'),fb=$('fb'),next=$('next'),dots=$('dots').children;
+  function screen(id){['start','play','end'].forEach(function(n){$(n).hidden=n!==id});}
+  function show(){
+    $('q').textContent=items[i].t;
+    $('count').textContent="Round "+round+" · Situation "+(i+1)+" of "+items.length;
+    [yes,no].forEach(function(b){b.disabled=false;b.classList.remove('picked')});
+    fb.hidden=true;next.hidden=true;
+    dots[i].className='now';
+  }
+  var timer;
+  function clearConfetti(){clearTimeout(timer);var o=$('confetti');if(o)o.remove();}
+  function confetti(){
+    clearConfetti();
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var box=document.createElement('div'),colors=['#FFD60A','#FFB020','#1D4ED8','#38BDF8','#F43F5E','#16A34A'];
+    box.id='confetti';box.setAttribute('aria-hidden','true');
+    for(var k=0;k<160;k++){
+      var c=document.createElement('i');
+      c.style.cssText='left:'+Math.random()*100+'%;background:'+colors[k%colors.length]+';animation-duration:'+(2.5+Math.random()*2)+'s;animation-delay:'+Math.random()*1.2+'s;--x:'+(Math.random()*200-100)+'px;--r:'+(Math.random()*1080-540)+'deg';
+      box.appendChild(c);
+    }
+    document.body.appendChild(box);
+    timer=setTimeout(clearConfetti,6000);
+  }
+  function start(){clearConfetti();items=shuffle(ids.slice()).map(function(n){return bank[n]});i=0;answers=[];[].forEach.call(dots,function(d){d.className=''});screen('play');show();}
+  function ans(v){
+    var it=items[i],ok=v===it.a;answers.push(ok);
+    yes.disabled=no.disabled=true;(v?yes:no).classList.add('picked');
+    dots[i].className=ok?'ok':'no';
+    fb.className='verdict'+(ok?'':' no');
+    fb.innerHTML="<b>"+(ok?"Correct!":"Not quite.")+"</b>"+it.e;
+    fb.hidden=false;
+    next.textContent=i<items.length-1?"Next situation →":"See my result →";
+    next.hidden=false;next.focus();
+  }
+  function finish(){
+    var n=answers.filter(Boolean).length,all=n===items.length;
+    $('rank').textContent=all?"Knowledge Guardian!":n>=2?"Almost there!":"Keep learning!";
+    $('final').textContent=n+" / "+items.length;
+    $('advice').textContent=all?"You know when to share and when to stop.":"Review the ones you missed, then try again.";
+    $('recap').innerHTML=items.map(function(it,k){return "<li class='"+(answers[k]?"":"no")+"'>"+(answers[k]?CHECK:CROSS)+"<b>"+(it.a?"OK to share: ":"Don’t share: ")+"</b>"+it.e+"</li>"}).join('');
+    $('left').textContent=pool.length>=SIZE?"Take more gives you "+SIZE+" new situations.":"You’ve seen all "+bank.length+" situations. Take more starts mixing them again.";
+    $('cap').toggleAttribute('hidden',!all);
+    screen('end');$('more').focus({preventScroll:true});document.querySelector('.quiz').scrollIntoView({block:'start'});
+    if(all)confetti();
+  }
+  function newRound(){draw();round++;start();}
+  $('go').onclick=$('more').onclick=newRound;
+  $('again').onclick=start;
+  $('home').onclick=function(){round=0;clearConfetti();screen('start');$('go').focus();};
+  yes.onclick=function(){ans(true)};
+  no.onclick=function(){ans(false)};
+  next.onclick=function(){i++;if(i<items.length)show();else finish();};
+
+  var cs=document.querySelectorAll('#pledge .promise input');
+  function chk(){
+    var n=0;cs.forEach(function(c){if(c.checked)n++});
+    $('pm').textContent=n+" of "+cs.length+" promises";
+    $('fill').style.width=(n/cs.length*100)+"%";
+    $('badge').hidden=n!==cs.length;
+    if(n!==cs.length)$('cert').hidden=true;
+  }
+  cs.forEach(function(c){c.onchange=chk});chk();
+  function drawCert(name){
+    var cv=$('cv'),c=cv.getContext('2d'),W=1600,H=1130,serif="'Fraunces',Georgia,serif",sans="'DM Sans',system-ui,sans-serif";
+    function text(t,y,size,weight,color,font){
+      c.fillStyle=color;
+      do{c.font=weight+' '+size+'px '+font;size-=2}while(c.measureText(t).width>W-260&&size>20);
+      c.fillText(t,W/2,y);
+    }
+    c.textAlign='center';
+    c.fillStyle='#FFFFFF';c.fillRect(0,0,W,H);
+    c.strokeStyle='#0F2A80';c.lineWidth=36;c.strokeRect(18,18,W-36,H-36);
+    c.strokeStyle='#FFB020';c.lineWidth=8;c.strokeRect(64,64,W-128,H-128);
+    text('SHARE KNOWLEDGE, NOT PIRACY',170,30,700,'#A55600',sans);
+    text('Certificate of Pledge',280,86,800,'#0F2A80',serif);
+    text('This certificate is proudly given to',370,34,400,'#4A6490',sans);
+    text(name,500,100,800,'#1D4ED8',serif);
+    c.fillStyle='#FFB020';c.fillRect(400,540,800,6);
+    text('Certified Knowledge Sharer, for promising to:',625,34,700,'#0F2A5C',sans);
+    text('Get reviewers, e-books, and lectures only from legitimate sources',690,32,400,'#0F2A5C',sans);
+    text('Ask permission before sharing any copyrighted file',742,32,400,'#0F2A5C',sans);
+    text('Report suspected piracy instead of buying or sharing it',794,32,400,'#0F2A5C',sans);
+    c.beginPath();c.arc(W/2,920,70,0,Math.PI*2);c.fillStyle='#FFE033';c.fill();
+    c.lineWidth=6;c.strokeStyle='#0F2A80';c.stroke();
+    text('©',945,74,800,'#0F2A80',serif);
+    text(new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'}),1040,28,500,'#4A6490',sans);
+    cv.setAttribute('aria-label','Certificate of Pledge given to '+name);
+  }
+  function certName(){return $('nm').value.trim().replace(/\s+/g,' ')}
+  $('cform').onsubmit=function(e){
+    e.preventDefault();
+    var name=certName();
+    if(!name){$('err').textContent="Please type your name first.";$('nm').focus();return;}
+    $('err').textContent="";
+    function render(){drawCert(name);$('cert').hidden=false;$('cert').scrollIntoView({block:'nearest'});}
+    if(document.fonts&&document.fonts.load)Promise.all([document.fonts.load("800 80px Fraunces"),document.fonts.load("400 30px 'DM Sans'")]).then(render,render);
+    else render();
+  };
+  $('nm').oninput=function(){$('cert').hidden=true;$('err').textContent=""};
+  $('dl').onclick=function(){
+    var a=document.createElement('a');
+    a.href=$('cv').toDataURL('image/png');
+    a.download='Knowledge-Sharer-Certificate.png';
+    document.body.appendChild(a);a.click();a.remove();
+  };
+})();
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav a[href^="#"]'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))}).filter(Boolean);
+  var box=links.length?links[0].parentNode:null,last=null,tick=false;
+  function update(){
+    tick=false;
+    var y=window.scrollY+window.innerHeight*0.35,cur=null;
+    secs.forEach(function(s){if(s.offsetTop<=y)cur=s.id;});
+    if(secs.length&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur=secs[secs.length-1].id;
+    if(cur===last)return;
+    last=cur;
+    links.forEach(function(a){
+      var on=a.getAttribute('href')==='#'+cur;
+      a.classList.toggle('active',on);
+      if(on){a.setAttribute('aria-current','true');if(box&&box.scrollWidth>box.clientWidth)box.scrollLeft=a.offsetLeft-box.clientWidth/2+a.offsetWidth/2;}
+      else a.removeAttribute('aria-current');
+    });
+  }
+  function req(){if(!tick){tick=true;requestAnimationFrame(update);}}
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',req);
+  update();
+})();
+(function(){
+  var bs=[].slice.call(document.querySelectorAll('.tabs button'));
+  bs.forEach(function(b){b.onclick=function(){
+    bs.forEach(function(o){var on=o===b;o.setAttribute('aria-pressed',on);document.getElementById(o.getAttribute('aria-controls')).hidden=!on;});
+  }});
+})();
+</script>
+</body>
+</html>
